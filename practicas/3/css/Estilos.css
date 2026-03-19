@@ -1,0 +1,53 @@
+html{
+    height: 100%;
+}
+body{
+    margin: 0%;
+    padding: 0%;
+    background: linear-gradient(110deg, #ff83ba 0, #ff79c0 10%, #fc6fc6 20%, #ec65cc 30%, #d75dd2 40%, #be55d8 50%, #a050de 60%, #7a4fe3 70%, #4050e9 80%, #0052ed 90%, #0055f0 100%);;
+
+}
+
+.contenedor{
+    margin: 50px auto;
+    width: 400px;
+    padding: 30px;
+    background:rgb(0, 0, 0, .2) ;
+    border-radius: 10px;
+
+}
+.contenedor h2{
+    margin: 0 0 30;
+    padding: 0;
+    font-size: 30px;
+    color: #123142;
+    text-align: center;
+}
+
+.contenedor .elemento label{
+     color: whitesmoke;
+
+}
+
+.contenedor .elemento input{
+    width: 100%;
+    padding: 10px;
+    color: white;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid white;
+    margin-bottom: 30px;
+}
+
+.contenedor .elemento input[type = "submit"]{
+    background-color: #8c96d9 ;
+    border: none;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    padding: 15px;
+    margin-top: 60px;
+    
+
+
+}

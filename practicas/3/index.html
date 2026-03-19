@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario</title>
+  </head>
+  <body>
+    <h1>Formulario</h1>
+    <!--Con un formulario tenemos que especificar para donde va a ir
+    por tal motivo lo que hacemos es junto con form el parametro action y en comilas el destino 
+    Tambien si utilizamos "METHOD = "post"" ya no se visualizaran todos los datos en la url
+    Otro atributo que podemos utilizar es  "target" con sus dos posibilidades 
+    _blank que significa que se abra en otra pestaña o _self la cual dice que se va a prcesar en la misma pestaña
+    pero esta ultima esta por defauld, tambien esiste un atributo que nos ayuda para que nuestros formularios se autocompleten o no
+    esto se hace con: autocomplete="" cons us dos opciones off u on  donde off es que no se autocomplete y on que si y este esta por defaul  -->
+
+    <form action="lol" method="post" > 
+      <!--Si queremos añadir un marco a la encuesta se puede hacer colocando el parametro 
+      fieldset y para colocar un titulo en este lo podemos hacer con 
+      legend-->
+      <fieldset>
+        <legend>DATOS: </legend>
+        <!--
+         Hay dos atributos que podemos usar para evitar que el usuario modifique un campo de formulario, pero funcionan de forma distinta:
+         – `readonly`: impide que el usuario cambie el contenido, PERO permite seleccionarlo (por ejemplo, para copiar), y además el valor sí se envía cuando se envía el formulario.
+         – `disabled`: bloquea totalmente el campo, de modo que no se puede zeditar ni seleccionar, y además el contenido NO se envía al servidor cuando se somete el formulario.
+         -->
+
+        <label for="idpersona">|Id persona</label> <Br/>
+        <input type="text" id="idpersona" name="idpersona" disabled = "true" value="100">
+        <Br/>
+
+        <!--Tambien esta type = hidden que nos sirve para  un parametro oculato para el usuario -->
+        <input type="hidden" id="sistema" name="sistema" value="sap">
+
+
+        <label for="nombre"> Nombre: </label><br />
+        <input
+          type="text"
+          name="nombre"
+          id="nombre"
+          placeholder="Escribe tu nombre"
+          required="true"
+        /><br />
+        <label for="apellido"> Apellido: </label><br />
+        <input
+          type="text"
+          name="Apellido"
+          id="apellido"
+          placeholder="Escribe tu apellido"
+          required="true "
+        /><br />  
+        <label for="email"> Email: </label><br />
+        <input
+          type="email"
+          name="email"
+          id="email"
+          placeholder="Escriba su Email"
+          required="true"
+        /><br />
+        <!--Verificacion de edad-->
+        <label for="fechadenacimiento"> Fecha de nacimiento : </label><br />
+        <input
+          type="date"
+          name="fechadenacimiento"
+          id="fechadenacimiento"
+          placeholder="Escriba su Fecha de nacimiento"
+          required="true"
+        /><br />
+        <!--Pregun el genero con Radiobuttons o la opcion radio-->
+        <!--Radio seolo nos deja escojer una opción-->
+        <label> Genero </label><br />
+        <input
+          type="radio"
+          name="Genero "
+          id="  Femenenino"
+          value="Femenenino"
+        />
+        <label for="Femenenino"> Femenenino</label>
+        <br />
+        <input type="radio" name="Genero " id=" Masculino" value="Masculino" />
+        <label for="Masculino"> Masculino</label>
+        <br />
+        <input
+          type="radio"
+          name="Genero "
+          id=" Caballo de las Montañas"
+          value="Caballo de las Montañas"
+        />
+        <label for="Caballo de las Montañas"> Caballo de las Montañas</label>
+        <br />
+
+        <!--Ahora usamos Checkboxes para hacer una pregunta abierta-->
+        <!--Ya que esta nos deja tomar más de una opciones-->
+        <!--A diferencia de Rdio, que solo nos permite escojer una opción -->
+        <label> Género de música favorita </label><br />
+        <input type="checkbox" id="clasica" name="Musica" value="clasica" />
+        <label for="clasica"> Clasica </label><br />
+        <input type="checkbox" id="Pop" name="Musica" value="Pop" />
+        <label for="Pop"> Pop </label><br />
+        <br />
+        <label for="Genero">Genero</label>
+        <select name="Genero" id="Genero">
+          <option value="Masculino">Masculino</option>
+          <br />
+          <option value="Femenenino">Femenenino</option>
+          <option Values="3">Caballo de las Montañas</option>
+        </select>
+        <br />
+        <br />
+        <!--<label> se utiliza para asociar texto descriptivo con ulemento de formuñario-->
+        <label for="autos">Marca de autos favorita </label>
+        <!--<select> lo utlizamos para crear un menu desplegable -->
+        <!--Como esta selec solo se puede escojer un valor-->
+        <!--Para permitir que se selccionen varias opciones debe quedar de la siguiente forma-->
+        <!-- <select name="autos" id="autos" multiple = "true">-->
+        <select name="autos" id="autos">
+          <option value="volvo">volvo</option>
+          <option value="bmw">Bmw</option>
+          <option value="auidi">Audi</option>
+           <!--Si colocamos en una opción o option -->
+          <!--  <option value ="toyota"selected="true ">Toyota </option> -->
+          <!--va a parecer Toyota como opción predeterminda -->
+          <option value="toyota" selected>Toyota</option>
+        </select>
+        <br />
+        <br />
+
+        <!-- Aqui vamos a recibir un mensaje grande -->
+        <label for="comentario "> Comentario </label><Br/>
+        <!-- Textarea lo utilzamos para crear un campo de texto multilinea en un formulario
+        tambien tenemos al parametro "rows" El cual nos ayuda a especificar la altura inicial de area del texto en lineas 
+        y tambien esta "cols" El cual nos sirve para especificar el ancho inicial del área del texto en caracteres -->
+        <textarea name="comentario" id="comentario " rows="10" cols="50"> Escribe tu peticion, queja o reclamo con gusto la ignoraremos.
+        </textarea>
+        <br />
+        <br />
+
+        <input
+          type="submit"
+          value="enviar"
+          style="border-radius: 100px"
+        />
+        <!--Tambien podemos crear un boton paraa borrar todos los datos-->
+        <input type="reset" value="reset" style="border-radius: 100px; color:red;"><Br/>
+        <Br/>
+      </fieldset>
+    </form>
+  </body>
+</html>

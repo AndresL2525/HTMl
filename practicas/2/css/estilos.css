@@ -1,0 +1,42 @@
+/* *{
+    margin: 0;
+    padding: 0;
+} */
+.titulo {
+    color: red;
+    margin: 15px;
+    padding: 15px;
+    text-align: center;
+}
+.texto{
+    color:#f72585 ;
+    text-align: center;
+}
+h2 {
+    color:#457b9d ;
+}
+p {
+    color: #3f37c9;
+}
+.tarjeta{
+    border: 10px solid #560bad;
+    background-color: #f1faee;
+    text-align: center;
+    padding: 15px;
+    margin: 15px 115px;
+
+}
+.marco{
+    width:80%;
+    height: 400px;
+    border: black  solid 5px;
+    margin: auto;
+    justify-content: center; 
+}
+/*.contenedor {
+    display: flex;
+    justify-content: center; /* Centra horizontalmente */
+   /* align-items: center; /* Centra verticalmente (si el contenedor tiene altura) */
+   /* width: 100%;
+}
+    */
